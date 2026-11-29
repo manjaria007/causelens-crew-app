@@ -4,6 +4,10 @@ Three native Crew agents investigate why a business metric moved: the Detective 
 
 This is the standalone installation copy of [`crew/causelens/`](https://github.com/manjaria007/causelens/tree/main/crew/causelens) in the main CauseLens project. `app.json` is at this repository's root; no subdirectory setting is needed.
 
+![CauseLens page in the real Crew dashboard, with three agent tabs, a Temporary Detective chat and the labelled static reference console](https://raw.githubusercontent.com/manjaria007/causelens/f1e1d2dd92cd21bbb38dc0df67645aabc2bcead3/docs/crew-evidence/07-temporary-detective.png)
+
+Recorded Crew dashboard, app 0.1.7: native chat above, static reference console below. This historical screenshot is not a new 0.1.9 agent answer. [Original evidence and context](https://github.com/manjaria007/causelens/blob/f1e1d2dd92cd21bbb38dc0df67645aabc2bcead3/docs/crew-evidence/README.md).
+
 ## Install
 
 With Kiro Crew installed and `kirocrew setup` and `kirocrew doctor` passing:
@@ -29,6 +33,8 @@ Open the CauseLens page, choose **Detective**, and ask: **"Why did checkout conv
 - [Static reference demo](https://manjaria007.github.io/causelens/demo/)
 
 [`SOURCE.json`](SOURCE.json) pins the source commit and app subtree. Runtime, data, agent definitions, generated prompts and built UI are copied unchanged. The source references in `runtime/PACKAGE.json` and `prompts/SOURCE.json` refer to the main project. No simulator, answer key or credentials are packaged.
+
+The [0.1.9 native-run review](https://github.com/manjaria007/causelens/blob/f1e1d2dd92cd21bbb38dc0df67645aabc2bcead3/docs/crew-evidence/standalone-update-0.1.9/REVIEW.md) preserves two narrative errors: the Detective upgraded a possible tracking issue to "likely" and called an observed weekday-mix difference unestablished instead of its contribution being unestablished. The review supplies separately labelled corrections; the raw answer is unchanged. Exact numbers do not guarantee faithful prose, so review agent wording against the tool output.
 
 For development, edit the main project and use its `scripts/package_crew_app.py` and tests, then refresh this installation copy. The committed `ui/dist/index.mjs` runs without a local Node build. This publication does not change the analytics or make stronger causal claims: the reference attribution remains moderate and conditional on the assumed effect timing.
 
