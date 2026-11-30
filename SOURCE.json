@@ -1,9 +1,9 @@
 {
   "source_repository": "https://github.com/manjaria007/causelens",
-  "source_commit": "bb94a6cd61f866197c4762991f8ff0d58844fb50",
+  "source_commit": "e4b6e022743a22c1766fb1c642f97aee348582d6",
   "source_branch": "main",
   "source_subdirectory": "crew/causelens",
-  "source_app_tree": "21343e0197dfea8a64a0d063c38e57d38cfc263e",
-  "app_version": "0.1.9",
+  "source_app_tree": "5d1bead85ec4d12f9a48910accf82c2dc190db7c",
+  "app_version": "0.1.10",
   "note": "Published installation copy. Runtime, observed data, agents, prompts and built UI are unchanged from the source. README is adapted; LICENSE, app-registry.json, SOURCE.json and root .gitignore are added. Development history and Kiro specs remain in the source repository."
 }
