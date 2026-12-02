@@ -8,6 +8,8 @@ This is the standalone installation copy of [`crew/causelens/`](https://github.c
 
 Recorded Crew dashboard, app 0.1.7: native chat above, static reference console below. This historical screenshot is not a new 0.1.9 agent answer. [Original evidence and context](https://github.com/manjaria007/causelens/blob/f1e1d2dd92cd21bbb38dc0df67645aabc2bcead3/docs/crew-evidence/README.md).
 
+**Demo video:** [Watch on YouTube](https://youtu.be/4WQSbRIiqew?si=_sT1uxEmkTCXvlrM)
+
 ## Install
 
 With Kiro Crew installed and `kirocrew setup` and `kirocrew doctor` passing:
